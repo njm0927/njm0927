@@ -17,4 +17,6 @@
     </div>
 </div>
 
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=njm0927&layout=compact&theme=radical)
+
 
