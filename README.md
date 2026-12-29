@@ -18,5 +18,5 @@
     <img src="https://img.shields.io/badge/Notion-F3F3F3.svg?style=for-the-badge&logo=notion&logoColor=black" />
     </div>
 </div>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?njm0927=anuraghazra&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=njm0927&layout=compact)
 
